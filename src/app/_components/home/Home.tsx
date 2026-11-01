@@ -83,10 +83,10 @@ function shareWhatsApp() {
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.6, duration: 0.6 }}
         >
-          <a href="/cv.pdf" download className="bg-green-600 text-white px-3 py-1.5 rounded-lg hover:bg-blue-700 transition duration-300">
+          <a href="/Kerolos_Adly_CV.pdf" download className="bg-green-600 text-white px-3 py-1.5 rounded-lg hover:bg-blue-700 transition duration-300">
             Download CV <i className='fas fa-download'></i>
           </a>
-          <a href="/cv.pdf" target="_blank" className='bg-green-600 text-white px-3 py-1.5 rounded-lg hover:bg-blue-700 transition duration-300'>
+          <a href="/Kerolos_Adly_CV.pdf" target="_blank" className='bg-green-600 text-white px-3 py-1.5 rounded-lg hover:bg-blue-700 transition duration-300'>
             View CV
           </a>
         </motion.div>
