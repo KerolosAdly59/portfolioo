@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect, useState } from "react";
+import LampToggle from "./LampToggle";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -34,12 +35,10 @@ const Navbar = () => {
         </div>
 
         {/* Toggle Theme */}
-        <button
-          onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-          className="bg-transparent border-2 border-white dark:bg-gray-800 md:px-4 px-3 py-0.5 rounded-xl cursor-pointer"
-        >
-          <i className="fa-solid fa-circle-half-stroke"></i>
-        </button>
+        <LampToggle
+          theme={theme as "light" | "dark"}
+          onToggle={() => setTheme(theme === "dark" ? "light" : "dark")}
+        />
 
         {/* Desktop Menu */}
         <ul className="hidden md:flex gap-6 text-black font-medium dark:text-slate-200">
